@@ -24,14 +24,12 @@
 ### 🛠️ Tech Stack & Environment
 
 <div align="left">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-
+  <a href="#-tech-stack--environment"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
+  <a href="#-tech-stack--environment"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /></a>
+  <a href="#-tech-stack--environment"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /></a>
+  <a href="#-tech-stack--environment"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /></a>
+  <a href="#-tech-stack--environment"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /></a>
+  <a href="#-tech-stack--environment"><img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" /></a>
 </div>
 
 ---
@@ -39,6 +37,6 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayaan00139&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayaan00139&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/Ayaan00139"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayaan00139&show_icons=true&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/Ayaan00139"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayaan00139&layout=compact&theme=tokyonight&hide_border=true" /></a>
 </div>
