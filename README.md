@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hey, I'm Ayaan 👋
 
-<!--
-**Ayaan00139/Ayaan00139** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High school student (Class 11) from India, building things in Python on Arch Linux.  
+Harvard **CS50P** graduate — interested in AI systems, Computer Vision, Web Dev, and Cybersecurity.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 What I'm Building
+* **[OmniSearch](https://github.com/Ayaan00139/OmniSearch)** — Local, offline multimodal semantic file search engine using OpenAI CLIP vectors and NumPy cosine similarity. *(CS50P Final Project)*
+* **[Body-Analyser](https://github.com/Ayaan00139/Body-Analyser)** — Real-time webcam posture & fall detection system built with OpenCV and MediaPipe Pose.
+* **[UtsavHub](https://github.com/Ayaan00139/UtsavHub)** — Full-stack project.
+
+---
+
+### 🛠️ Tech & Tools
+`Python` · `NumPy` · `OpenCV` · `MediaPipe` · `PyTorch / CLIP` · `TypeScript / React` · `Node.js` · `Linux (Arch)`
