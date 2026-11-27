@@ -16,7 +16,7 @@
 | Project | What It Does | Tech |
 | :--- | :--- | :--- |
 | 🔍 **[OmniSearch](https://github.com/Ayaan00139/OmniSearch)** | Local, offline semantic file search engine *(CS50P Final Project)* — searches images, PDFs, code & zips by meaning | `Python` `CLIP` `NumPy` `PyPDF` |
-| 🧍 **[Body-Analyser](https://github.com/Ayaan00139/Body-Analyser)** | Real-time webcam posture tracker & fall detector with a live HUD dashboard | `Python` `OpenCV` `MediaPipe` |
+| 🧍 **[BodyAnalyser](https://github.com/Ayaan00139/Body-Analyser)** | Real-time webcam posture tracker & fall detector with a live HUD dashboard | `Python` `OpenCV` `MediaPipe` |
 | 🎉 **[UtsavHub](https://github.com/Ayaan00139/UtsavHub)** | Full-stack web platform | `TypeScript` `React` `Node.js` |
 
 ---
