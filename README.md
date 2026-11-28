@@ -2,7 +2,7 @@
 
 # Hey, I'm Ayaan 👋
 
-**Class 11 Student · Arch Linux · Python & Full-Stack Developer**
+**HighSchool Student · Arch Linux · Python & Full-Stack Developer**
 
 *Building various projects, doing DSA (c++), learning Golang  — heading into Cybersecurity & Systems.*
 
