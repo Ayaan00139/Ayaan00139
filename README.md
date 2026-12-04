@@ -37,6 +37,6 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/Ayaan00139"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Ayaan00139&show_icons=true&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Ayaan00139"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayaan00139&layout=compact&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/Ayaan00139"><img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=Ayaan00139&show_icons=true&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/Ayaan00139"><img height="165" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Ayaan00139&layout=compact&theme=tokyonight&hide_border=true" /></a>
 </div>
