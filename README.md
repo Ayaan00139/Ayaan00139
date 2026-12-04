@@ -36,7 +36,7 @@
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <a href="https://github.com/Ayaan00139"><img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=Ayaan00139&show_icons=true&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Ayaan00139"><img height="165" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Ayaan00139&layout=compact&theme=tokyonight&hide_border=true" /></a>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Ayaan00139&show_icons=true&theme=tokyonight&hide_border=true" alt="Ayaan's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=Ayaan00139&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
