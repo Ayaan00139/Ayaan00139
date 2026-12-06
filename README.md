@@ -35,9 +35,11 @@
 ---
 
 ### 📊 GitHub Stats
-<a href="#">
-  <p align="center">
+
+<p align="center">
+  <a href="#">
   <img height="160" src="https://github-readme-stats-salesp07.vercel.app/api?username=Ayaan00139&show_icons=true&theme=tokyonight&hide_border=true" alt="Ayaan's GitHub Stats" />
-  <img height="160" src="https://streak-stats.demolab.com/?user=Ayaan00139&theme=tokyonight&hide_border=true" alt="Ayaan's GitHub Streak" />  
-  </p>
-</a>
+  <img height="160" src="https://streak-stats.demolab.com/?user=Ayaan00139&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="160" src="https://streak-stats.demolab.com/?user=Ayaan00139&theme=tokyonight&hide_border=true" alt="Ayaan's GitHub Streak" />
+  </a>
+</p>
