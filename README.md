@@ -16,10 +16,11 @@
 | Project | What It Does | Tech |
 | :--- | :--- | :--- |
 | **[UtsavHub](https://github.com/Ayaan00139/UtsavHub)** | Full-stack event & vendor marketplace with JWT + refresh-token auth, Redis, Rate limiting, and Ratings/Favorites | `TypeScript` `React` `Node.js` `MongoDB` `Redis` |
-| **[OmniSearch](https://github.com/Ayaan00139/OmniSearch)** | Local, offline semantic file search engine *(CS50P Final Project)* — searches images, PDFs, code & zips by meaning | `Python` `CLIP` `NumPy` `PyPDF` |
 | **[CodeSync](https://github.com/Ayaan00139/Collaborative-Code-Editor)** | Real-time collaborative code editor & multi-language code runner with CRDT sync | `TypeScript` `React` `Socket.io` `Docker` |
-| **[Body-Analyser](https://github.com/Ayaan00139/Body-Analyser)** | Real-time webcam posture tracker & fall detector with a live HUD dashboard | `Python` `OpenCV` `MediaPipe` |
 | **[miniredis](https://github.com/Ayaan00139/miniredis)** | Redis clone in Go with TCP/RESP server (`redis-cli` compatible), TTL expiration , AOF persistence, Logging And Metrics | `Go` `TCP` `RESP` `AOF` |
+| **[OmniSearch](https://github.com/Ayaan00139/OmniSearch)** | Local, offline semantic file search engine *(CS50P Final Project)* — searches images, PDFs, code & zips by meaning | `Python` `CLIP` `NumPy` `PyPDF` |
+| **[Body-Analyser](https://github.com/Ayaan00139/Body-Analyser)** | Real-time webcam posture tracker & fall detector with a live HUD dashboard | `Python` `OpenCV` `MediaPipe` |
+
 ---
 
 ### 🛠️ Tech Stack & Environment
