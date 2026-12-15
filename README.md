@@ -19,6 +19,7 @@
 | **[OmniSearch](https://github.com/Ayaan00139/OmniSearch)** | Local, offline semantic file search engine *(CS50P Final Project)* — searches images, PDFs, code & zips by meaning | `Python` `CLIP` `NumPy` `PyPDF` |
 | **[CodeSync](https://github.com/Ayaan00139/Collaborative-Code-Editor)** | Real-time collaborative code editor & multi-language code runner with CRDT sync | `TypeScript` `React` `Socket.io` `Docker` |
 | **[Body-Analyser](https://github.com/Ayaan00139/Body-Analyser)** | Real-time webcam posture tracker & fall detector with a live HUD dashboard | `Python` `OpenCV` `MediaPipe` |
+| **[miniredis](https://github.com/Ayaan00139/miniredis)** | Lightweight Redis clone in Go with a concurrent TCP/RESP server (redis-cli compatible), interactive CLI, TTL expiration with background cleanup, AOF persistence, and metrics/logging middleware. |
 ---
 
 ### 🛠️ Tech Stack & Environment
