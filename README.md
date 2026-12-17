@@ -2,9 +2,9 @@
 
 # Hey, I'm Ayaan 👋
 
-**HighSchool Student · Arch Linux · Python & Full-Stack Developer**
+**HighSchool Student · Arch Linux · Python & Full-Stack Developer · looking to break into Cybersecurity & Systems.**
 
-*Building various projects, doing DSA (c++), learning Golang  — heading into Cybersecurity & Systems.*
+*Current State: Building various projects, doing DSA (c++), learning Golang*
 
 [![CS50P Certified](https://img.shields.io/badge/Harvard_CS50P-Certified_2026-A51C30?style=for-the-badge&logo=harvard&logoColor=white)](https://cs50.harvard.edu/certificates/963b9262-8681-4043-b4cd-10cbe0bd0c00)
 </div>
