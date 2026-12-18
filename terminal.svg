@@ -83,13 +83,13 @@
     </text>
 
     <text y="34">
-      <tspan class="repo">miniredis:</tspan><tspan class="val">     Redis clone (TTL, AOF, metrics) </tspan><tspan class="cyan">[Go • TCP • RESP • AOF]</tspan>
-    </text>
-    <text y="64">
       <tspan class="repo">PayGrid:</tspan><tspan class="val">       Double-entry ledger &amp; microsvcs  </tspan><tspan class="cyan">[Go • Postgres • Docker] </tspan><tspan class="yellow">(WIP)</tspan>
     </text>
-    <text y="94">
+    <text y="64">
       <tspan class="repo">UtsavHub:</tspan><tspan class="val">      Event &amp; vendor marketplace      </tspan><tspan class="green">[TS • React • Node • Mongo • Redis]</tspan>
+    </text>
+    <text y="94">
+      <tspan class="repo">miniredis:</tspan><tspan class="val">     Redis clone (TTL, AOF, metrics) </tspan><tspan class="cyan">[Go • TCP • RESP • AOF]</tspan>
     </text>
     <text y="124">
       <tspan class="repo">CodeSync:</tspan><tspan class="val">      Collaborative editor &amp; runner   </tspan><tspan class="purple">[TS • React • Socket.io • CRDT • Docker]</tspan>
