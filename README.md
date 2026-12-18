@@ -2,6 +2,8 @@
   <a href="#"><img src="https://raw.githubusercontent.com/Ayaan00139/Ayaan00139/main/terminal.svg?v=6" width="100%" alt="ayaan@github terminal profile" /></a>
 </p>
 
+### Badges
+
 <p align="center">
   <a href="https://cs50.harvard.edu/certificates/963b9262-8681-4043-b4cd-10cbe0bd0c00">
     <img src="https://img.shields.io/badge/Harvard_CS50P-Certified_2026-A51C30?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50P Certified" />
@@ -10,7 +12,7 @@
 
 ---
 
-### 🛠️ Tech Stack & Environment
+### Tech Stack & Environment
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -21,7 +23,7 @@
   <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
 </p>
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img height="160" src="https://github-readme-stats-salesp07.vercel.app/api?username=Ayaan00139&show_icons=true&theme=tokyonight&hide_border=true" alt="Ayaan's GitHub Stats" />
