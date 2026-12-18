@@ -1,5 +1,11 @@
 <p align="center">
-  <a href="#"><img src="./terminal.svg?v=3" alt="ayaan@github terminal profile" /></a>
+  <a href="#"><img src="./terminal.svg?v=5" width="100%" alt="ayaan@github terminal profile" /></a>
+</p>
+
+<p align="center">
+  <a href="https://cs50.harvard.edu/certificates/963b9262-8681-4043-b4cd-10cbe0bd0c00">
+    <img src="https://img.shields.io/badge/Harvard_CS50P-Certified_2026-A51C30?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50P Certified" />
+  </a>
 </p>
 
 ---
