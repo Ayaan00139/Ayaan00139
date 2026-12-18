@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="530" viewBox="0 0 900 530" role="img" aria-label="Ayaan00139 GitHub Terminal Profile">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c222b"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; }
+      .title { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, sans-serif; font-size: 12.5px; fill: #8b949e; }
+      .ascii { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #39c5cf; white-space: pre; }
+      .key { fill: #58a6ff; font-weight: 700; }
+      .val { fill: #e6edf3; }
+      .muted { fill: #8b949e; }
+      .green { fill: #3fb950; font-weight: 700; }
+      .yellow { fill: #d29922; }
+      .purple { fill: #bc8cff; }
+      .cyan { fill: #39c5cf; }
+      .red { fill: #ff7b72; }
+      .repo { fill: #58a6ff; font-weight: 700; }
+    </style>
+  </defs>
+
+  <!-- Outer Window -->
+  <rect x="2" y="2" width="896" height="526" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M 2 16 Q 2 2 16 2 L 884 2 Q 898 2 898 16 L 898 40 L 2 40 Z" fill="url(#headerGrad)"/>
+  <line x1="2" y1="40" x2="898" y2="40" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="21" r="6" fill="#27c93f"/>
+
+  <!-- Window Title -->
+  <text x="450" y="25" text-anchor="middle" class="title">ayaan@archlinux: ~/Ayaan00139</text>
+
+  <!-- Arch Linux ASCII Logo (Left) -->
+  <g transform="translate(36, 78)">
+    <text y="0" class="ascii" xml:space="preserve">       /\</text>
+    <text y="18" class="ascii" xml:space="preserve">      /  \</text>
+    <text y="36" class="ascii" xml:space="preserve">     /\   \</text>
+    <text y="54" class="ascii" xml:space="preserve">    /      \</text>
+    <text y="72" class="ascii" xml:space="preserve">   /   ,,   \</text>
+    <text y="90" class="ascii" xml:space="preserve">  /   |  |  -\</text>
+    <text y="108" class="ascii" xml:space="preserve"> /_-''    ''-_\</text>
+  </g>
+
+  <!-- Neofetch Info (Right) -->
+  <g transform="translate(215, 76)" class="mono">
+    <text y="0">
+      <tspan class="key">ayaan</tspan><tspan class="muted">@</tspan><tspan class="green">github</tspan>
+    </text>
+    <text y="18" class="muted">──────────────────────────────────────────</text>
+
+    <text y="40"><tspan class="key">OS       </tspan><tspan class="val">Arch Linux (Hyprland)</tspan></text>
+    <text y="62"><tspan class="key">Focus    </tspan><tspan class="val">Cybersecurity • Go • Cloud &amp; Systems</tspan></text>
+    <text y="84"><tspan class="key">Langs    </tspan><tspan class="val">Go, Python, C/C++, TypeScript, SQL</tspan></text>
+    <text y="106"><tspan class="key">Infra    </tspan><tspan class="val">PostgreSQL, Redis, Docker, Linux</tspan></text>
+    <text y="128"><tspan class="key">Learning </tspan><tspan class="val">Distributed Systems, AppSec, Container Sec</tspan></text>
+    <text y="150"><tspan class="key">Contact  </tspan><tspan class="cyan">ayaanpahuja795@gmail.com</tspan></text>
+
+    <!-- Terminal Color Palette Blocks -->
+    <g transform="translate(0, 168)">
+      <rect x="0"   y="0" width="24" height="14" rx="2" fill="#21262d"/>
+      <rect x="28"  y="0" width="24" height="14" rx="2" fill="#ff7b72"/>
+      <rect x="56"  y="0" width="24" height="14" rx="2" fill="#3fb950"/>
+      <rect x="84"  y="0" width="24" height="14" rx="2" fill="#d29922"/>
+      <rect x="112" y="0" width="24" height="14" rx="2" fill="#58a6ff"/>
+      <rect x="140" y="0" width="24" height="14" rx="2" fill="#bc8cff"/>
+      <rect x="168" y="0" width="24" height="14" rx="2" fill="#39c5cf"/>
+      <rect x="196" y="0" width="24" height="14" rx="2" fill="#e6edf3"/>
+    </g>
+  </g>
+
+  <!-- Divider -->
+  <line x1="32" y1="278" x2="868" y2="278" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Projects Section -->
+  <g transform="translate(36, 308)" class="mono">
+    <text y="0">
+      <tspan class="green">❯ </tspan><tspan class="val">ls -lh </tspan><tspan class="cyan">~/projects</tspan>
+    </text>
+
+    <text y="32">
+      <tspan class="muted">drwxr-xr-x  </tspan><tspan class="repo">miniredis </tspan><tspan class="val"> Redis clone in Go (TCP/RESP, AOF, TTL, CLI)   </tspan><tspan class="cyan">[Go]</tspan>
+    </text>
+    <text y="58">
+      <tspan class="muted">drwxr-xr-x  </tspan><tspan class="repo">PayGrid   </tspan><tspan class="val"> Double-entry ledger &amp; payments microservices  </tspan><tspan class="cyan">[Go • Postgres] </tspan><tspan class="yellow">(WIP)</tspan>
+    </text>
+    <text y="84">
+      <tspan class="muted">drwxr-xr-x  </tspan><tspan class="repo">CodeSync  </tspan><tspan class="val"> Real-time collaborative code editor           </tspan><tspan class="purple">[MERN • WS • Docker]</tspan>
+    </text>
+    <text y="110">
+      <tspan class="muted">drwxr-xr-x  </tspan><tspan class="repo">UtsavHub  </tspan><tspan class="val"> Full-stack event management platform          </tspan><tspan class="green">[Node • MongoDB]</tspan>
+    </text>
+  </g>
+
+  <!-- Next / Status Prompt -->
+  <g transform="translate(36, 462)" class="mono">
+    <text y="0">
+      <tspan class="green">❯ </tspan><tspan class="val">cat </tspan><tspan class="cyan">roadmap.txt</tspan>
+    </text>
+    <text y="26">
+      <tspan class="muted"># </tspan><tspan class="val">PayGrid </tspan><tspan class="muted">-&gt; </tspan><tspan class="red">UtsavHub Security Audit </tspan><tspan class="muted">-&gt; </tspan><tspan class="cyan">Rootless Container Sandbox in Go</tspan>
+    </text>
+    <rect x="646" y="13" width="9" height="16" fill="#58a6ff" opacity="0.85"/>
+  </g>
+</svg>
