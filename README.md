@@ -8,6 +8,9 @@
   <a href="https://cs50.harvard.edu/certificates/963b9262-8681-4043-b4cd-10cbe0bd0c00">
     <img src="https://img.shields.io/badge/Harvard_CS50P-Certified_2026-A51C30?style=for-the-badge&logo=harvard&logoColor=white" alt="CS50P Certified" />
   </a>
+  <a href="https://www.linkedin.com/in/ayaan-pahuja-635780290/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
