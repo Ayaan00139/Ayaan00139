@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="650" viewBox="0 0 940 650" role="img" aria-label="Ayaan00139 GitHub Terminal Profile">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c222b"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 16.5px; }
+      .title { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, sans-serif; font-size: 14px; fill: #8b949e; }
+      .ascii { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15.5px; fill: #39c5cf; white-space: pre; }
+      .key { fill: #58a6ff; font-weight: 700; }
+      .val { fill: #e6edf3; }
+      .muted { fill: #8b949e; }
+      .green { fill: #3fb950; font-weight: 700; }
+      .yellow { fill: #d29922; font-weight: 700; }
+      .purple { fill: #bc8cff; }
+      .cyan { fill: #39c5cf; }
+      .red { fill: #ff7b72; }
+      .repo { fill: #58a6ff; font-weight: 700; }
+    </style>
+  </defs>
+
+  <!-- Outer Window -->
+  <rect x="2" y="2" width="936" height="646" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M 2 16 Q 2 2 16 2 L 924 2 Q 938 2 938 16 L 938 42 L 2 42 Z" fill="url(#headerGrad)"/>
+  <line x1="2" y1="42" x2="938" y2="42" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Window Title -->
+  <text x="470" y="27" text-anchor="middle" class="title">ayaan@archlinux: ~/Ayaan00139</text>
+
+  <!-- Arch Linux ASCII Logo (Left) -->
+  <g transform="translate(28, 86)">
+    <text y="0" class="ascii" xml:space="preserve">       /\</text>
+    <text y="21" class="ascii" xml:space="preserve">      /  \</text>
+    <text y="42" class="ascii" xml:space="preserve">     /\   \</text>
+    <text y="63" class="ascii" xml:space="preserve">    /      \</text>
+    <text y="84" class="ascii" xml:space="preserve">   /   ,,   \</text>
+    <text y="105" class="ascii" xml:space="preserve">  /   |  |  -\</text>
+    <text y="126" class="ascii" xml:space="preserve"> /_-''    ''-_\</text>
+  </g>
+
+  <!-- Neofetch Info (Right) -->
+  <g transform="translate(215, 78)" class="mono">
+    <text y="0">
+      <tspan class="key">ayaan</tspan><tspan class="muted">@</tspan><tspan class="green">github</tspan>
+    </text>
+    <text y="22" class="muted">──────────────────────────────────────────</text>
+
+    <text y="48"><tspan class="key">Role     </tspan><tspan class="val">High School Student • Cybersec &amp; Systems</tspan></text>
+    <text y="74"><tspan class="key">OS       </tspan><tspan class="val">Arch Linux (Hyprland)</tspan></text>
+    <text y="100"><tspan class="key">Langs    </tspan><tspan class="val">Go, Python, C/C++, TypeScript/JS, SQL</tspan></text>
+    <text y="126"><tspan class="key">Infra    </tspan><tspan class="val">PostgreSQL, Redis, Docker, Node.js, React</tspan></text>
+    <text y="152"><tspan class="key">Cert     </tspan><tspan class="yellow">Harvard CS50P (2026)</tspan></text>
+    <text y="178"><tspan class="key">Current  </tspan><tspan class="val">Learning Go • DSA (C++) • Trying To Break In CyberSecurity</tspan></text>
+    <text y="204"><tspan class="key">Contact  </tspan><tspan class="cyan">ayaanpahuja795@gmail.com</tspan></text>
+
+    <!-- Terminal Color Palette Blocks -->
+    <g transform="translate(0, 224)">
+      <rect x="0"   y="0" width="28" height="16" rx="2" fill="#21262d"/>
+      <rect x="32"  y="0" width="28" height="16" rx="2" fill="#ff7b72"/>
+      <rect x="64"  y="0" width="28" height="16" rx="2" fill="#3fb950"/>
+      <rect x="96"  y="0" width="28" height="16" rx="2" fill="#d29922"/>
+      <rect x="128" y="0" width="28" height="16" rx="2" fill="#58a6ff"/>
+      <rect x="160" y="0" width="28" height="16" rx="2" fill="#bc8cff"/>
+      <rect x="192" y="0" width="28" height="16" rx="2" fill="#39c5cf"/>
+      <rect x="224" y="0" width="28" height="16" rx="2" fill="#e6edf3"/>
+    </g>
+  </g>
+
+  <!-- Divider -->
+  <line x1="28" y1="336" x2="912" y2="336" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Projects Section -->
+  <g transform="translate(28, 368)" class="mono">
+    <text y="0">
+      <tspan class="green">❯ </tspan><tspan class="val">ls -lh </tspan><tspan class="cyan">~/projects</tspan>
+    </text>
+
+    <text y="64">
+      <tspan class="repo">PayGrid:</tspan><tspan class="val">       Double-entry ledger &amp; microsvcs  </tspan><tspan class="cyan">[Go • Postgres • Docker] </tspan><tspan class="yellow">(WIP)</tspan>
+    </text>
+    <text y="34">
+      <tspan class="repo">miniredis:</tspan><tspan class="val">     Redis clone (TTL, AOF, metrics) </tspan><tspan class="cyan">[Go • TCP • RESP • AOF]</tspan>
+    </text>
+    <text y="94">
+      <tspan class="repo">UtsavHub:</tspan><tspan class="val">      Event &amp; vendor marketplace      </tspan><tspan class="green">[TS • React • Node • Mongo • Redis]</tspan>
+    </text>
+    <text y="124">
+      <tspan class="repo">CodeSync:</tspan><tspan class="val">      Collaborative editor &amp; runner   </tspan><tspan class="purple">[TS • React • Socket.io • CRDT • Docker]</tspan>
+    </text>
+    <text y="154">
+      <tspan class="repo">OmniSearch:</tspan><tspan class="val">    Offline semantic file search    </tspan><tspan class="yellow">[Python • CLIP • NumPy • PyPDF]</tspan>
+    </text>
+    <text y="184">
+      <tspan class="repo">Body-Analyser:</tspan><tspan class="val"> Real-time posture tracker HUD   </tspan><tspan class="yellow">[Python • OpenCV • MediaPipe]</tspan>
+    </text>
+  </g>
+
+  <!-- Next / Status Prompt -->
+  <g transform="translate(28, 590)" class="mono">
+    <text y="0">
+      <tspan class="green">❯ </tspan><tspan class="val">cat </tspan><tspan class="cyan">roadmap.txt</tspan>
+    </text>
+    <text y="28">
+      <tspan class="muted"># </tspan><tspan class="val">PayGrid </tspan><tspan class="muted">-&gt; </tspan><tspan class="green">DSA </tspan><tspan class="muted">-&gt; </tspan><tspan class="red">PayGrid Security Audit </tspan><tspan class="muted">-&gt; </tspan><tspan class="cyan">Rootless Container Sandboxes</tspan>
+    </text>
+    <rect x="772" y="13" width="10" height="18" fill="#58a6ff" opacity="0.85"/>
+  </g>
+</svg>
