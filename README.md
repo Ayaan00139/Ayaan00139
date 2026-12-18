@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#"><img src="https://raw.githubusercontent.com/Ayaan00139/Ayaan00139/main/terminal.svg?v=9" width="100%" alt="ayaan@github terminal profile" /></a>
+  <a href="#"><img src="https://raw.githubusercontent.com/Ayaan00139/Ayaan00139/88a4765/terminal.svg" width="100%" alt="ayaan@github terminal profile" /></a>
 </p>
 
 ### Badges
