@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#"><img src="./terminal.svg?v=5" width="100%" alt="ayaan@github terminal profile" /></a>
+  <a href="#"><img src="https://raw.githubusercontent.com/Ayaan00139/Ayaan00139/main/terminal.svg?v=6" width="100%" alt="ayaan@github terminal profile" /></a>
 </p>
 
 <p align="center">
