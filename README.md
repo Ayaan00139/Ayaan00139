@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#"><img src="./terminal.svg" alt="ayaan@github terminal profile" /></a>
+  <a href="#"><img src="./terminal.svg?v=3" alt="ayaan@github terminal profile" /></a>
 </p>
 
 ---
